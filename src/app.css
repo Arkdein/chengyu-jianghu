@@ -556,3 +556,8 @@ html, body { background-color: var(--paper); }
 .yp-seal:nth-child(4n+1) .seal4 { --r: -4deg; }
 .yp-empty { width: 44px; height: 44px; border-radius: 5px; border: 1.5px dashed rgba(178, 58, 43, .25); background: rgba(255, 255, 255, .25); }
 .yinpu-tip { margin: 10px 2px 0; color: #4A443C; text-align: center; }
+
+/* 元鼎 · arkdein maker mark */
+.ad-credit { margin: 10px 0 0; text-align: center; font-size: 11px; }
+.ad-credit a { display: inline-flex; align-items: center; gap: 6px; color: var(--mute); text-decoration: none; }
+.ad-credit a:hover { text-decoration: underline; }

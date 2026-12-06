@@ -169,6 +169,7 @@ export function Home() {
         </div>
       )}
       <div class="foot">门派：{hallOf(s.profile.menpai).name}（{s.profile.menpai}） · 笔顺判定：{STRICTNESS[s.profile.strict].label} · <a href="#/settings">设置</a></div>
+      <p class="ad-credit"><a href="https://arkdein.github.io/" target="_blank" rel="noopener"><svg viewBox="10 7 80 80" width="14" height="14" aria-hidden="true" focusable="false"><mask id="ad-m" maskUnits="userSpaceOnUse" x="0" y="0" width="100" height="100"><rect width="100" height="100" fill="#fff" /><circle cx="50" cy="20" r="16" /><circle cx="76" cy="65" r="16" /><circle cx="24" cy="65" r="16" /></mask><circle cx="50" cy="50" r="30" fill="none" stroke="currentColor" stroke-width="10" mask="url(#ad-m)" /><circle cx="50" cy="50" r="7" fill="currentColor" /><circle cx="50" cy="20" r="12" fill="#B33A2E" /><circle cx="76" cy="65" r="12" fill="#1F4E8C" /><circle cx="24" cy="65" r="12" fill="#4E9A7A" /></svg><span>元鼎 · arkdein</span></a></p>
     </div>
   );
 }
